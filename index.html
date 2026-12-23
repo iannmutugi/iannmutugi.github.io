@@ -5,18 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Ian Mutugi Njue — Data and Statistical Analyst. Economics & Statistics with IT. Python, R, SQL, Power BI, Excel. Public-sector budget reporting and data visualisation." />
   <meta name="author" content="Ian Mutugi Njue" />
+  <meta name="theme-color" content="#0b0f14" />
   <title>Ian Mutugi Njue | Data and Statistical Analyst</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
   <!-- Navigation -->
-  <nav class="navbar">
+  <nav class="navbar" id="navbar">
     <div class="container nav-container">
       <a href="#home" class="logo">IAN<span>.</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
@@ -32,37 +33,35 @@
 
   <!-- Hero -->
   <header id="home" class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-text">
-        <p class="hero-eyebrow">Data and Statistical Analyst · Embu, Kenya</p>
+        <p class="hero-eyebrow">Data &amp; Statistical Analyst · Embu, Kenya</p>
         <h1>Ian Mutugi Njue</h1>
         <p class="hero-subtitle">
           Turning complex data into clear insights. Experienced in public-sector budget reporting, time-series analysis, and building dashboards that support decision-making.
         </p>
         <p class="hero-availability">
-          <span class="status-dot"></span>
+          <span class="status-dot" aria-hidden="true"></span>
           Open to data and statistical analyst roles
         </p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">View Projects</a>
           <a href="mailto:ian.n.mutugi@gmail.com" class="btn btn-outline">Email Me</a>
-          <a href="https://github.com/iannmutugi" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+          <a href="https://github.com/iannmutugi" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
         </div>
         <div class="hero-meta">
           <a href="mailto:ian.n.mutugi@gmail.com">ian.n.mutugi@gmail.com</a>
           <span class="meta-sep">·</span>
           <span>0726 147 012</span>
           <span class="meta-sep">·</span>
-          <a href="https://github.com/iannmutugi" target="_blank" rel="noopener">github.com/iannmutugi</a>
+          <a href="https://github.com/iannmutugi" target="_blank" rel="noopener noreferrer">github.com/iannmutugi</a>
         </div>
       </div>
       <div class="hero-photo">
         <div class="photo-frame">
-          <!-- To add your photo: save it as photo.jpg in this folder, then replace the div below with:
-               <img src="photo.jpg" alt="Ian Mutugi Njue" /> -->
-          <div class="photo-placeholder" aria-hidden="true">IM</div>
+          <img src="assets/photo.jpg" alt="Ian Mutugi Njue" width="200" height="200" />
         </div>
-        <p class="photo-hint">Add your photo as <code>photo.jpg</code></p>
       </div>
     </div>
   </header>
@@ -83,11 +82,11 @@
         <div class="about-highlights">
           <div class="highlight-card">
             <span class="highlight-number">10+</span>
-            <span class="highlight-label">Datasets cleaned & validated</span>
+            <span class="highlight-label">Datasets cleaned &amp; validated</span>
           </div>
           <div class="highlight-card">
             <span class="highlight-number">20+</span>
-            <span class="highlight-label">M&E indicators tracked</span>
+            <span class="highlight-label">M&amp;E indicators tracked</span>
           </div>
           <div class="highlight-card">
             <span class="highlight-number">2×</span>
@@ -132,7 +131,7 @@
               <li>Compiled, cleaned and validated 10+ datasets for the 2024/2025 Budget Implementation Report, improving data reliability for decision-makers</li>
               <li>Analysed budget and performance data with Excel pivot tables and advanced formulas to support planning and tracking</li>
               <li>Built PowerPoint dashboards and briefings that turned figures into clear talking points</li>
-              <li>Tracked 20+ Monitoring and Evaluation (M&E) indicators and sourced economic datasets</li>
+              <li>Tracked 20+ Monitoring and Evaluation (M&amp;E) indicators and sourced economic datasets</li>
             </ul>
           </div>
         </article>
@@ -162,7 +161,7 @@
 
       <div class="projects-grid projects-grid-main">
 
-        <a href="projects/inflation.html" target="_blank" rel="noopener" class="project-card project-card-link">
+        <a href="projects/inflation.html" class="project-card project-card-link">
           <div class="project-top">
             <span class="project-badge">Featured</span>
             <div class="project-tags">
@@ -178,7 +177,7 @@
           </div>
         </a>
 
-        <a href="projects/agriculture.html" target="_blank" rel="noopener" class="project-card project-card-link">
+        <a href="projects/agriculture.html" class="project-card project-card-link">
           <div class="project-top">
             <span class="project-badge">SQL</span>
             <div class="project-tags">
@@ -194,7 +193,7 @@
           </div>
         </a>
 
-        <a href="https://github.com/iannmutugi" target="_blank" rel="noopener" class="project-card project-card-link">
+        <a href="https://github.com/iannmutugi" target="_blank" rel="noopener noreferrer" class="project-card project-card-link">
           <div class="project-top">
             <div class="project-tags">
               <span>Python</span><span>Pandas</span><span>Matplotlib</span>
@@ -212,12 +211,12 @@
         <article class="project-card">
           <div class="project-top">
             <div class="project-tags">
-              <span>Excel</span><span>PowerPoint</span><span>M&E</span>
+              <span>Excel</span><span>PowerPoint</span><span>M&amp;E</span>
             </div>
           </div>
           <h3>County Budget Implementation Reporting</h3>
           <p>
-            Compiled and validated 10+ datasets for the 2024/2025 Budget Implementation Report at County Government of Embu. Built dashboards and tracked 20+ M&E indicators.
+            Compiled and validated 10+ datasets for the 2024/2025 Budget Implementation Report at County Government of Embu. Built dashboards and tracked 20+ M&amp;E indicators.
           </p>
           <div class="project-footer">
             <span class="project-note">Attachment · Economic Department</span>
@@ -234,19 +233,19 @@
       <h2 class="section-title">Skills</h2>
       <div class="skills-grid">
         <div class="skill-group">
-          <h3>Programming & Analysis</h3>
+          <h3>Programming &amp; Analysis</h3>
           <ul class="skill-tags">
             <li>Python (Pandas, NumPy)</li>
             <li>R</li>
             <li>SQL</li>
-            <li>Data cleaning & validation</li>
+            <li>Data cleaning &amp; validation</li>
           </ul>
         </div>
         <div class="skill-group">
-          <h3>Visualisation & BI</h3>
+          <h3>Visualisation &amp; BI</h3>
           <ul class="skill-tags">
             <li>Power BI</li>
-            <li>Matplotlib & Seaborn</li>
+            <li>Matplotlib &amp; Seaborn</li>
             <li>Excel (pivot tables, advanced formulas)</li>
             <li>PowerPoint dashboards</li>
             <li>Financial modelling</li>
@@ -255,19 +254,19 @@
         <div class="skill-group">
           <h3>Statistics</h3>
           <ul class="skill-tags">
-            <li>Descriptive & inferential statistics</li>
+            <li>Descriptive &amp; inferential statistics</li>
             <li>Econometrics</li>
-            <li>Time series & forecasting</li>
+            <li>Time series &amp; forecasting</li>
             <li>Sampling</li>
             <li>Predictive modelling</li>
           </ul>
         </div>
         <div class="skill-group">
-          <h3>Tools & Other</h3>
+          <h3>Tools &amp; Other</h3>
           <ul class="skill-tags">
             <li>RDBMS</li>
             <li>Microsoft Office Suite</li>
-            <li>M&E indicators</li>
+            <li>M&amp;E indicators</li>
             <li>Analytical thinking</li>
             <li>Attention to detail</li>
           </ul>
@@ -303,7 +302,7 @@
   <!-- Certifications -->
   <section id="certifications" class="section section-alt">
     <div class="container">
-      <h2 class="section-title">Certifications & Achievements</h2>
+      <h2 class="section-title">Certifications &amp; Achievements</h2>
       <ul class="certs-list">
         <li>
           <div class="cert-left">
@@ -353,22 +352,22 @@
       </p>
       <div class="contact-cards">
         <a href="mailto:ian.n.mutugi@gmail.com" class="contact-card">
-          <span class="contact-icon">✉</span>
+          <span class="contact-icon" aria-hidden="true">✉</span>
           <span class="contact-label">Email</span>
           <span class="contact-value">ian.n.mutugi@gmail.com</span>
         </a>
-        <a href="https://github.com/iannmutugi" target="_blank" rel="noopener" class="contact-card">
-          <span class="contact-icon">⌘</span>
+        <a href="https://github.com/iannmutugi" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">⌘</span>
           <span class="contact-label">GitHub</span>
           <span class="contact-value">github.com/iannmutugi</span>
         </a>
         <div class="contact-card">
-          <span class="contact-icon">☎</span>
+          <span class="contact-icon" aria-hidden="true">☎</span>
           <span class="contact-label">Phone</span>
           <span class="contact-value">0726 147 012</span>
         </div>
         <div class="contact-card">
-          <span class="contact-icon">◎</span>
+          <span class="contact-icon" aria-hidden="true">◎</span>
           <span class="contact-label">Location</span>
           <span class="contact-value">Embu, Kenya</span>
         </div>
