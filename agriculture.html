@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kenya Agricultural Production Analysis — SQL project by Ian Mutugi Njue" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>Kenya Agricultural Production Analysis | Ian Mutugi Njue</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">IAN<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#contact" class="btn-nav">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="project-page">
+    <div class="container">
+      <a href="../index.html#projects" class="back-link">← Back to projects</a>
+
+      <span class="project-badge">SQL · Agriculture</span>
+      <h1>Kenya Agricultural Production Analysis</h1>
+      <div class="project-tags" style="margin-bottom:1.1rem">
+        <span>SQL</span><span>SQLite</span><span>Window Functions</span><span>CTEs</span><span>Joins</span>
+      </div>
+      <p class="lead">
+        End-to-end SQL analysis of a practice agricultural dataset covering 12 counties, 6,000 farms and 60,000 production records (2015–2024). Explored rainfall patterns, crop profitability, certified seed and fertilizer effects, sales-channel price premiums, loan and cooperative impacts, and productivity drivers including education, gender and farm size.
+      </p>
+
+      <div class="project-meta-row">
+        <div class="meta-block">
+          <h4>Data</h4>
+          <ul>
+            <li>12 counties across 5 regions (Central, Eastern, Rift Valley, Western, Nyanza)</li>
+            <li>6,000 farms linked to production records</li>
+            <li>60,000 farm–season–crop observations (2015–2024)</li>
+            <li>11 crops including Maize, Beans, Tomatoes, Tea, Coffee, Potatoes</li>
+          </ul>
+        </div>
+        <div class="meta-block">
+          <h4>SQL Techniques</h4>
+          <ul>
+            <li>CTEs, window functions (RANK, DENSE_RANK, LAG, NTILE, running totals)</li>
+            <li>Multi-table joins (farms × production × counties)</li>
+            <li>Conditional aggregation and median via row numbers</li>
+            <li>Profit-per-acre rankings, cost structure, YoY price changes</li>
+          </ul>
+        </div>
+      </div>
+
+      <h4 class="charts-heading">Key Results</h4>
+      <div class="charts-grid">
+        <figure class="chart-card">
+          <img src="../assets/agri_profit_by_crop.png" alt="Average profit per acre by crop" loading="lazy" />
+          <figcaption>Tomatoes and cabbage lead profit per acre; cereals earn substantially less.</figcaption>
+        </figure>
+        <figure class="chart-card">
+          <img src="../assets/agri_maize_price.png" alt="Maize price trend 2015-2024" loading="lazy" />
+          <figcaption>Maize farm-gate price nearly doubled from 2015 to 2024 (+78%).</figcaption>
+        </figure>
+        <figure class="chart-card">
+          <img src="../assets/agri_fertilizer_yield.png" alt="Maize yield by fertilizer band" loading="lazy" />
+          <figcaption>Higher fertilizer use is associated with higher maize yields (1,457 → 1,974 kg/acre).</figcaption>
+        </figure>
+        <figure class="chart-card">
+          <img src="../assets/agri_sales_channel.png" alt="Maize price by sales channel" loading="lazy" />
+          <figcaption>Export/processor and cooperative channels pay premiums over middlemen.</figcaption>
+        </figure>
+      </div>
+
+      <ul class="project-findings">
+        <li><strong>Profitability:</strong> Tomatoes (~KES 950k/acre) and cabbage (~KES 679k/acre) far out-earn maize (~KES 99k/acre)</li>
+        <li><strong>Certified seed:</strong> Maize yield +18% with certified seed (1,771 vs 1,498 kg/acre)</li>
+        <li><strong>Sales channels:</strong> Export/processor maize price 27% above middlemen (KES 86 vs 68/kg)</li>
+        <li><strong>Fertilizer response:</strong> Clear positive gradient from 0 kg to 76+ kg per acre</li>
+        <li><strong>Institutions:</strong> Cooperative members earn higher profit per acre on maize despite similar prices</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ian Mutugi Njue</p>
+      <p class="footer-note"><a href="../index.html">Portfolio home</a></p>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
